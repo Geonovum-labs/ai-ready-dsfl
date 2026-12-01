@@ -88,7 +88,7 @@ let respecConfig = {
       },
       {
         name: "Sjaak Derksen",
-        company: "Rijksgeologsche Dienst Nederland",
+        company: "Rijksgeologische Dienst Nederland",
         companyURL: "https://www.geologischedienst.nl/",
       },
       {
@@ -107,9 +107,24 @@ let respecConfig = {
         companyURL: "https://www.kadaster.nl",
       },
       {
+        name: "Lex Lubbers",
+        company: "Gradient",
+        companyURL: "https://gradient-ds.com/",
+      },
+      {
         name: "Pano Maria",
         company: "Modeldesk",
         companyURL: "https://modeldesk.io",
+      },
+      {
+        name: "Cristian Meo",
+        company: "LatentWorlds",
+        companyURL: "https://latentworlds.ai/",
+      },
+      {
+        name: "Federico Poli",
+        company: "LatentWorlds",
+        companyURL: "https://latentworlds.ai/",
       },
       {
         name: "Clemens Portele",
@@ -172,6 +187,14 @@ let respecConfig = {
   },
 
   // [2] Gebruikt voor: het overkoepelende doel en vijf van de Zicht op Nederland-doelen.
+  "ZON": {
+    title: "Zicht op Nederland: Samen datagedreven werken aan de fysieke leefomgeving",
+    href: "https://www.zichtopnl.nl/",
+    authors: ["Beraad voor Geo-informatie"],
+    publisher: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+    date: "April 2024",
+    status: "Meerjarenvisie"
+  },
   "BZK-ZON-DA": {
     title: "Zicht op Nederland doelarchitectuur (Werkversie, 26 oktober 2026)",
     href: "https://geonovum.github.io/ZON-DA/",
