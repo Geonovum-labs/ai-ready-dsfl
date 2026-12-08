@@ -143,7 +143,7 @@ let respecConfig = {
       },
       {
         name: "Johan Vandewalle",
-        company: "Enact",
+        company: "Enact Advisory",
         companyURL: "...",
       }
     ],
