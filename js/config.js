@@ -333,6 +333,22 @@ let respecConfig = {
     publisher: "GOV.UK",
     date: "2026-01-19"
   },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C5, C6).
+  "EU-HVD": {
+    title: "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use",
+    href: "https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj",
+    authors: ["European Commission"],
+    publisher: "Official Journal of the European Union",
+    date: "2023-01-20"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C8).
+  "EU-GDPR": {
+    title: "Regulation (EU) 2016/679 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation)",
+    href: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    authors: ["European Parliament", "Council of the European Union"],
+    publisher: "Official Journal of the European Union",
+    date: "2016-05-04"
+  },
   // [21] Verordening (EU) 2024/1689 (AI-verordening), vastgesteld op 13 juni 2024 en
   // bekendgemaakt in het Publicatieblad op 12 juli 2024.
   "EU-AIACT": {
