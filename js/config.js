@@ -307,6 +307,20 @@ let respecConfig = {
     date: "2025"
   },
 
+  // Gebruikt in hoofdstuk 4, sectie "Business capabilities and the capability map".
+  // Versie/datum te bevestigen: de pagina toont geen versienummer; vervangt G189 (2018).
+  "TOGAF-CAP": {
+    title: "TOGAF Series Guide: Business Capabilities",
+    href: "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capabilities.html",
+    publisher: "The Open Group"
+  },
+  "ARCHIMATE": {
+    title: "ArchiMate 3.2 Specification",
+    href: "https://pubs.opengroup.org/architecture/archimate32-doc/",
+    publisher: "The Open Group",
+    date: "2022"
+  },
+
   // [18] Britse richtlijn; een referentie, geen Nederlands beleid. Gebruikt op frame 10:
   // onderbouwing voor C1, C7, C8, C9, C10 en C11; kandidaat-capabilities C12 en C13
   // (pijler "Data and metadata quality").
