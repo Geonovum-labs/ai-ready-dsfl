@@ -41,7 +41,7 @@ let respecConfig = {
 
   //-- publishDate is verplicht. Als je werkversie gekozen hebt  dan pakt Respec
   //-- de pushdate maar de publishDate is nog steeds verplicht.
-  publishDate: "2026-02-09",
+  publishDate: "2026-12-08",
   
   //-- publishVersion is verplicht. Hij mag wel leeg zijn [], maar niet de lege string zijn "".
   publishVersion: [],
@@ -143,8 +143,8 @@ let respecConfig = {
       },
       {
         name: "Johan Vandewalle",
-        company: "Enact",
-        companyURL: "...",
+        company: "Enact Advisory",
+        companyURL: "https://www.enact.be",
       }
     ],
 
@@ -307,8 +307,22 @@ let respecConfig = {
     date: "2025"
   },
 
+  // Gebruikt in hoofdstuk 4, sectie "Business capabilities and the capability map".
+  // Versie/datum te bevestigen: de pagina toont geen versienummer; vervangt G189 (2018).
+  "TOGAF-CAP": {
+    title: "TOGAF Series Guide: Business Capabilities",
+    href: "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capabilities.html",
+    publisher: "The Open Group"
+  },
+  "ARCHIMATE": {
+    title: "ArchiMate 3.2 Specification",
+    href: "https://pubs.opengroup.org/architecture/archimate32-doc/",
+    publisher: "The Open Group",
+    date: "2022"
+  },
+
   // [18] Britse richtlijn; een referentie, geen Nederlands beleid. Gebruikt op frame 10:
-  // onderbouwing voor C1, C7, C8, C9, C10 en C11; kandidaat-capabilities C12 en C13
+  // onderbouwing voor capabilities in de pijler "Data and metadata quality".
   // (pijler "Data and metadata quality").
   "GDS-AIReady": {
     title: "Guidelines and best practices for making government datasets ready for AI",
@@ -318,6 +332,87 @@ let respecConfig = {
     ],
     publisher: "GOV.UK",
     date: "2026-01-19"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C1).
+  "KADASTER-BGT2025": {
+    title: "Jaarrapportage BGT 2025",
+    href: "https://www.kadaster.nl/rss-bag-data-correcties-lv/-/asset_publisher/JICiZtrxUrDr/content/jaarverslag-bgt-2025",
+    publisher: "Kadaster",
+    date: "2026-03-19"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C2). Tabel 7, p. 28.
+  "KADASTER-EVAL2025": {
+    title: "Wettelijke evaluatie Kadaster 2025: Zekerheid voor morgen",
+    href: "https://www.eerstekamer.nl/overig/20260521/rapport_wettelijke_evaluatie/document",
+    authors: ["A. van der Vlist", "R. de Man"],
+    publisher: "ABDTOPConsult",
+    date: "2026-02-20"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C2).
+  "KADASTER-HANDVEST": {
+    title: "Onderdelen Kwaliteitssysteem en kwaliteitshandvest",
+    href: "https://www.kadaster.nl/over-ons/beleid/kwaliteitssysteem",
+    publisher: "Kadaster"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C5, C6).
+  "EU-HVD": {
+    title: "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use",
+    href: "https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj",
+    authors: ["European Commission"],
+    publisher: "Official Journal of the European Union",
+    date: "2023-01-20"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C8).
+  "EU-GDPR": {
+    title: "Regulation (EU) 2016/679 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation)",
+    href: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    authors: ["European Parliament", "Council of the European Union"],
+    publisher: "Official Journal of the European Union",
+    date: "2016-05-04"
+  },
+  // [21] Verordening (EU) 2024/1689 (AI-verordening), vastgesteld op 13 juni 2024 en
+  // bekendgemaakt in het Publicatieblad op 12 juli 2024.
+  "EU-AIACT": {
+    title: "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)",
+    href: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    authors: [
+      "European Parliament",
+      "Council of the European Union"
+    ],
+    publisher: "Official Journal of the European Union",
+    date: "2024-06-13"
+  },
+
+  // [22] Mededeling van de Europese Commissie, COM(2018) 237 final: de Europese AI-strategie.
+  "EU-AIS": {
+    title: "Artificial Intelligence for Europe (COM(2018) 237 final)",
+    href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52018DC0237",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2018-04-25"
+  },
+
+  // [23] Mededeling van de Europese Commissie, COM(2025) 723 final: de Apply AI-strategie.
+  "EU-AAIS": {
+    title: "Apply AI Strategy (COM(2025) 723 final)",
+    href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0723",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2025-10-08"
+  },
+  // Mededeling van de Europese Commissie van 19 november 2025: Data Union Strategy.
+  "EU-DUS": {
+    title: "Data Union Strategy: Unlocking data for AI",
+    href: "https://digital-strategy.ec.europa.eu/en/library/data-union-strategy-unlocking-data-ai",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2025-11-19"
   },
     MIM12: {
       id: "MIM12",
