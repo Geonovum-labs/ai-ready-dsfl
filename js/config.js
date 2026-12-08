@@ -319,6 +319,50 @@ let respecConfig = {
     publisher: "GOV.UK",
     date: "2026-01-19"
   },
+  // [21] Verordening (EU) 2024/1689 (AI-verordening), vastgesteld op 13 juni 2024 en
+  // bekendgemaakt in het Publicatieblad op 12 juli 2024.
+  "EU-AIACT": {
+    title: "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)",
+    href: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    authors: [
+      "European Parliament",
+      "Council of the European Union"
+    ],
+    publisher: "Official Journal of the European Union",
+    date: "2024-06-13"
+  },
+
+  // [22] Mededeling van de Europese Commissie, COM(2018) 237 final: de Europese AI-strategie.
+  "EU-AIS": {
+    title: "Artificial Intelligence for Europe (COM(2018) 237 final)",
+    href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52018DC0237",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2018-04-25"
+  },
+
+  // [23] Mededeling van de Europese Commissie, COM(2025) 723 final: de Apply AI-strategie.
+  "EU-AAIS": {
+    title: "Apply AI Strategy (COM(2025) 723 final)",
+    href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0723",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2025-10-08"
+  },
+  // Mededeling van de Europese Commissie van 19 november 2025: Data Union Strategy.
+  "EU-DUS": {
+    title: "Data Union Strategy: Unlocking data for AI",
+    href: "https://digital-strategy.ec.europa.eu/en/library/data-union-strategy-unlocking-data-ai",
+    authors: [
+      "European Commission"
+    ],
+    publisher: "European Commission",
+    date: "2025-11-19"
+  },
     MIM12: {
       id: "MIM12",
       title: "MIM - Metamodel Informatie Modellering (Versie 1.2)",
