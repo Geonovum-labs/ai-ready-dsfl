@@ -123,7 +123,7 @@ var localBiblio = {
   },
 
   // [18] Britse richtlijn; een referentie, geen Nederlands beleid. Gebruikt op frame 10:
-  // onderbouwing voor C1, C7, C8, C9, C10 en C11; kandidaat-capabilities C12 en C13
+  // onderbouwing voor capabilities in de pijler "Data and metadata quality".
   // (pijler "Data and metadata quality").
   "GDS-AIReady": {
     title: "Guidelines and best practices for making government datasets ready for AI",
