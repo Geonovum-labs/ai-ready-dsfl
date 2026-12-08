@@ -333,6 +333,27 @@ let respecConfig = {
     publisher: "GOV.UK",
     date: "2026-01-19"
   },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C1).
+  "KADASTER-BGT2025": {
+    title: "Jaarrapportage BGT 2025",
+    href: "https://www.kadaster.nl/rss-bag-data-correcties-lv/-/asset_publisher/JICiZtrxUrDr/content/jaarverslag-bgt-2025",
+    publisher: "Kadaster",
+    date: "2026-03-19"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C2). Tabel 7, p. 28.
+  "KADASTER-EVAL2025": {
+    title: "Wettelijke evaluatie Kadaster 2025: Zekerheid voor morgen",
+    href: "https://www.eerstekamer.nl/overig/20260521/rapport_wettelijke_evaluatie/document",
+    authors: ["A. van der Vlist", "R. de Man"],
+    publisher: "ABDTOPConsult",
+    date: "2026-02-20"
+  },
+  // Gebruikt in hoofdstuk 4, sectie "Constraints" (C2).
+  "KADASTER-HANDVEST": {
+    title: "Onderdelen Kwaliteitssysteem en kwaliteitshandvest",
+    href: "https://www.kadaster.nl/over-ons/beleid/kwaliteitssysteem",
+    publisher: "Kadaster"
+  },
   // Gebruikt in hoofdstuk 4, sectie "Constraints" (C5, C6).
   "EU-HVD": {
     title: "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use",
