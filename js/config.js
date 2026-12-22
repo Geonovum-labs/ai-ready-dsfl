@@ -88,7 +88,7 @@ let respecConfig = {
       },
       {
         name: "Sjaak Derksen",
-        company: "Rijksgeologische Dienst Nederland",
+        company: "Geologische Dienst Nederland",
         companyURL: "https://www.geologischedienst.nl/",
       },
       {
