@@ -135,6 +135,22 @@ var localBiblio = {
     date: "2026-01-19"
   },
 
+  // Used in chapter 2, section "Service blueprint".
+  "BITNER": {
+    title: "Service Blueprinting: A Practical Technique for Service Innovation. California Management Review, 50(3), 66–94",
+    href: "https://doi.org/10.2307/41166446",
+    authors: ["M. J. Bitner", "A. L. Ostrom", "F. N. Morgan"],
+    publisher: "University of California, Berkeley",
+    date: "2008"
+  },
+  // Used in chapter 2, section "Service blueprint".
+  "SHOSTACK": {
+    title: "Designing Services That Deliver. Harvard Business Review, 62(1), 133–139",
+    authors: ["G. L. Shostack"],
+    publisher: "Harvard Business Review",
+    date: "1984"
+  },
+
   // [20] Mededeling van de Europese Commissie, COM(2020) 66 final.
   "EU-DataStrategy": {
     title: "A European strategy for data (COM(2020) 66 final)",
